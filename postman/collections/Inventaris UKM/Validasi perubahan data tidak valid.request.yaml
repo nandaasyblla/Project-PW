@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:3002/api/barang/1
+method: PATCH
+body:
+  type: json
+  content: "{\r\n    \"jumlah\": -5\r\n}"
+order: 7000

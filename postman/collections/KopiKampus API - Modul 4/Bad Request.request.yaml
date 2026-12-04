@@ -1,0 +1,12 @@
+$kind: http-request
+url: http://localhost:3000/api/menu
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "nama": "",
+      "harga": 0,
+      "kategori": "Minuman"
+    }
+order: 6000

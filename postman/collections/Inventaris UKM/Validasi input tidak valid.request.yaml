@@ -1,0 +1,17 @@
+$kind: http-request
+url: http://localhost:3002/api/barang
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"nama\": \"\",\r
+
+    \    \"kategori\": \"\"\r
+
+    ,\r
+
+    \"jumlah\": -1,\r
+
+    \"kondisi\": \"Rusak\"}"
+order: 3000

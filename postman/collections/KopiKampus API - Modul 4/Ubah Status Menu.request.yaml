@@ -1,0 +1,10 @@
+$kind: http-request
+url: http://localhost:3000/api/menu/1
+method: PATCH
+body:
+  type: json
+  content: |-
+    {
+        "tersedia":false
+    }
+order: 4000

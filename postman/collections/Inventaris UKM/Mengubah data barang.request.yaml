@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:3002/api/barang/1
+method: PATCH
+body:
+  type: json
+  content: "{\r
+
+    \    \"jumlah\": 4,\r
+
+    \    \"kondisi\": \"Perlu Perbaikan\"\r
+
+    }"
+order: 5000

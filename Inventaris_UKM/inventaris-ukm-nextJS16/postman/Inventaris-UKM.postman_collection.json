@@ -1,0 +1,132 @@
+{
+  "info": {
+    "name": "Inventaris UKM - Tugas 3",
+    "description": "Pengujian endpoint CRUD Inventaris UKM",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET Semua Barang",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/barang"
+      }
+    },
+    {
+      "name": "POST Tambah Barang",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nama\": \"Laptop UKM\",\n  \"kategori\": \"Elektronik\",\n  \"jumlah\": 2,\n  \"kondisi\": \"Baik\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "http://localhost:3000/api/barang"
+      }
+    },
+    {
+      "name": "POST Validasi Gagal 400",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nama\": \"\",\n  \"kategori\": \"\",\n  \"jumlah\": -1,\n  \"kondisi\": \"Rusak\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "http://localhost:3000/api/barang"
+      }
+    },
+    {
+      "name": "GET Detail Barang ID 1",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/barang/1"
+      }
+    },
+    {
+      "name": "PATCH Ubah Barang ID 1",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jumlah\": 4,\n  \"kondisi\": \"Perlu Perbaikan\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "http://localhost:3000/api/barang/1"
+      }
+    },
+    {
+      "name": "PATCH Validasi Gagal 400",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jumlah\": -5\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": "http://localhost:3000/api/barang/1"
+      }
+    },
+    {
+      "name": "DELETE Barang ID 2",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:3000/api/barang/2"
+      }
+    },
+    {
+      "name": "GET ID Tidak Ada 404",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/barang/999"
+      }
+    },
+    {
+      "name": "DELETE ID Tidak Ada 404",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:3000/api/barang/999"
+      }
+    }
+  ]
+}
